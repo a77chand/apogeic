@@ -341,6 +341,12 @@ func _on_team() -> void:
 	nominee.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	nominee.custom_minimum_size = Vector2(500.0, 0.0)
 	col.add_child(nominee)
+	var nominee_link: LinkButton = LinkButton.new()
+	nominee_link.text = "See our official Space Apps team page"
+	nominee_link.uri = "https://www.spaceappschallenge.org/2026/find-a-team/nebula-forge2/"
+	nominee_link.add_theme_font_size_override("font_size", 15)
+	nominee_link.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
+	col.add_child(nominee_link)
 	for item in TEAM:
 		var role: Array = item
 		var head: Label = UI.label(str(role[0]), 17, UI.C_ACCENT)
