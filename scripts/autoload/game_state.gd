@@ -10,8 +10,8 @@ const Craft = preload("res://scripts/core/craft.gd")
 const SAVE_PATH: String = "user://save.json"
 
 # ---- mission progress rules (see is_mission_open, record_mission_result, the lives below)
-const STAGE_SIZE: int = 7               # missions come in stages of 7
-const STAGE_STARS_NEEDED: int = 17      # stars (of 21) in a stage to open the next stage
+const STAGE_SIZE: int = 6               # missions come in stages of 6 (30 missions = 5 stages)
+const STAGE_STARS_NEEDED: int = 15      # stars (of 18) in a stage to open the next stage
 const MAX_LIVES: int = 5
 const LIFE_SECONDS: float = 3600.0      # one life comes back every hour
 const STARDUST_PER_PERFECT: int = 500   # the first time a mission gets 3 stars
@@ -378,7 +378,7 @@ func total_stars() -> int:
 	return n
 
 
-## Missions come in stages of 7: stage 0 is missions 1-7, stage 1 is 8-14, and so on.
+## Missions come in stages of 6: stage 0 is missions 1-6, stage 1 is 7-12, and so on.
 func stage_of(index: int) -> int:
 	return index / STAGE_SIZE
 

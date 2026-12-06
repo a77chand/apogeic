@@ -277,7 +277,7 @@ static func run() -> Array:
 	Sim.ops_week(level, ev, decay_st, {})
 	_same(fails, "the orbit decays after three weeks", decay_st["end_reason"], "orbit_decay")
 	# --- the missions
-	_same(fails, "twenty missions", Data.MISSIONS.size(), 20)
+	_same(fails, "thirty missions", Data.MISSIONS.size(), 30)
 	var lvl2: Dictionary = Data.load_level("level2")
 	var lvl3: Dictionary = Data.load_level("level3")
 	_same(fails, "mission 2 loads", str(lvl2.get("goal_data_type", "")), "spectra")

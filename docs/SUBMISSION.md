@@ -11,7 +11,7 @@ For the NASA problem, we took the judges' idea of autonomous trucks and set it w
 ## What we built
 
 - **Training (4 puzzles):** mass, power, data link, budget and time. Each ends with an animated simulation of what really happens to your design.
-- **20 missions based on real spaceflights** from the USA, USSR/Russia, China, India, Europe, Japan, the UK, Denmark and SpaceX, from Sputnik 1 to TROPICS.
+- **30 missions based on real spaceflights** from the USA, USSR/Russia, China, India, Europe, Japan, the UK, Denmark, Canada, Ghana and commercial operators, from Sputnik 1 to the Mars CubeSats.
   - **Real decisions:** in 9 of the missions, one option is what the real team did, and the game tells you so after you choose.
   - **Feedback:** every choice is rated (optimal, fair, costly) with the reason.
 - **The NASA problem, in three challenges:** pick sensors (camera, stereo, lidar, radar, VIPER-style headlights, NASA Ames structured light) and run a drive test where the rover hops over rocks it spots; plan safe routes (three map sets) for a solar-powered hopping rover; time the drive as the shadows sweep around the pole.

@@ -38,8 +38,13 @@ Details of how each source is used, and what is only illustrative, are in [`TRUC
 | Mars Climate Orbiter | [NASA Science](https://science.nasa.gov/mission/mars-climate-orbiter/) |
 | Chandrayaan-1 (ISRO) | [NASA NSSDCA 2008-052A](https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2008-052A) |
 | TROPICS | [NASA Science](https://science.nasa.gov/mission/tropics/) |
+| Telstar 1 | [NASA NSSDCA 1962-029A](https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1962-029A) |
+| Alouette 1 (Canada) | [NASA NSSDCA 1962-049A](https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1962-049A) |
+| Hubble Space Telescope | [NASA Science](https://science.nasa.gov/mission/hubble/) |
+| Galileo | [NASA Science](https://science.nasa.gov/mission/galileo/) |
+| Mars Cube One (MarCO) | [NASA Science](https://science.nasa.gov/mission/marco/) |
 
-The other twelve missions (including ESA's Sentinel-5P and PROBA-1, JAXA's Hitomi and ISRO's IRNSS-1H) cite the reference pages listed in each level's `based_on` block in `data/level*.json` and in the in-game Resources panel.
+The other seventeen missions (including ESA's Sentinel-5P and PROBA-1, JAXA's Hitomi and ISRO's IRNSS-1H) cite the reference pages listed in each level's `based_on` block in `data/level*.json` and in the in-game Resources panel.
 
 ## 4. NASA photographs (Space trivia, 20 images, each credited "Image: NASA")
 

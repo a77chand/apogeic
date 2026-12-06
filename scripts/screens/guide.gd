@@ -30,7 +30,7 @@ const RULES: Array = [
 	["clock", "Every day costs money"],
 	["wrench", "Removing a part costs rework time"],
 	["timer", "Events have a timer: answer or pay"],
-	["star", "20 missions, each from a real spaceflight"],
+	["star", "30 missions, each from a real spaceflight"],
 ]
 
 const ROW_H: float = 66.0       # height of one step row

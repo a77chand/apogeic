@@ -1,5 +1,5 @@
 extends Control
-## Choose a mission. 20 missions, each based on a real spaceflight, as tall cards that slide
+## Choose a mission. 30 missions, each based on a real spaceflight, as tall cards that slide
 ## left and right (arrows, arrow keys or the mouse wheel). "All missions" lists every one
 ## by name. "Go to next mission" starts the next one in order.
 ##
