@@ -8,10 +8,10 @@ A space mission design game for the NASA Space Apps Challenge 2026, by team **Ne
 
 **[▶ Play it in your browser (no install)](https://a77chand.github.io/apogeic-game/)** · [One-page summary](docs/SUBMISSION.md) · [NASA data and resources](docs/NASA_DATA.md) · [Credits](docs/CREDITS.md) · [MIT license](LICENSE)
 
-> ### 🏅 Global Nominees
+> ### 🏅 [Global Nominees](https://www.spaceappschallenge.org/2026/find-a-team/nebula-forge2/)
 > Congratulations to the Global Nominees! These projects were selected by Local Event and Universal Event judges to advance to Global Judging. We are so proud of these teams and the entire NASA Space Apps community for addressing challenges we face on Earth and in space.
 >
-> **AP0GEIC 11 by Nebula Forge is a Global Nominee** of NASA Space Apps Challenge 2026.
+> **AP0GEIC 11 by Nebula Forge is a Global Nominee** of NASA Space Apps Challenge 2026. [See the team's official Space Apps page](https://www.spaceappschallenge.org/2026/find-a-team/nebula-forge2/).
 
 ## Try it in 2 minutes:
 
