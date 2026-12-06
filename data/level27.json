@@ -59,7 +59,7 @@
     "deadline_day": 155
   },
   "orbit": {
-    "name": "Low Earth orbit, about 400 km (from the space station)",
+    "name": "Low Earth orbit, about 400 km",
     "period_min": 92.6,
     "eclipse_min": 36
   },
@@ -220,7 +220,7 @@
     },
     {
       "group": "Orbit",
-      "label": "Low Earth orbit, about 400 km (from the space station)",
+      "label": "Low Earth orbit, about 400 km",
       "state": "chosen",
       "why": ""
     },
