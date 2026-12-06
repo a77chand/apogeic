@@ -117,7 +117,7 @@ REAL = {
  "level24": ("Earth orbit, then on to Jupiter", "Space Shuttle", "Carried Galileo up on STS-34, with an upper stage to leave orbit."),
  "level25": ("Spiral out to a lunar orbit", "Ariane 5", "Europe's heavy rocket, shared with two other satellites."),
  "level26": ("Elliptical Mars orbit, about 420 x 77,000 km", "PSLV-XL", "India's rocket with six large strap-on boosters."),
- "level27": ("Low Earth orbit, about 400 km (from the space station)", "Falcon 9", "SpaceX's reusable rocket, carrying a cargo ship to the station."),
+ "level27": ("Low Earth orbit, about 400 km", "Falcon 9", "SpaceX's reusable rocket, carrying a cargo ship to the station."),
  "level28": ("Flight past Mars (heliocentric)", "Atlas V", "Launched InSight and the two MarCO CubeSats together."),
  "level29": ("Low Earth orbit, about 720 km", "Falcon Heavy", "SpaceX's three-core heavy rocket, carrying many small satellites."),
  "level30": ("Venus orbit (planned), then a second try", "H-IIA", "Japan's main rocket."),
