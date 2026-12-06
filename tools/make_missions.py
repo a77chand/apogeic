@@ -1,4 +1,4 @@
-"""Builds the 20 missions (data/level4.json ... level20.json) and prints their unlock order.
+"""Builds the 30 missions (data/level4.json ... level30.json) and prints their unlock order.
 
 Every mission is based on a real spaceflight from somewhere in the world. The game numbers
 come from one of the three hand-made missions (level1 = camera, level2 = air instrument,
@@ -117,11 +117,61 @@ MISSIONS = [
         story="The first two of these hurricane-watching CubeSats were lost when their small rocket failed in 2022. NASA flew the remaining four in 2023, and they worked.",
         lesson="Learn from a failure, fix it, and fly again.",
         source="NASA Science, \"TROPICS\"", url="https://science.nasa.gov/mission/tropics/")),
+    dict(name="Radio Blackout", tpl=1, rocket=L, problem="Radiation", events=["solar_storm", "radio_interference"], based_on=dict(
+        mission="Telstar 1", agency="AT&T / Bell Labs / NASA", country="USA", year=1962, outcome="partial",
+        story="The first satellite to relay live television across the Atlantic. About seven months later it failed, because a high-altitude nuclear test had filled the radiation belts with charged particles.",
+        lesson="Radiation wears out electronics, so shield what you cannot replace.",
+        source="NASA NSSDCA Master Catalog, \"Telstar 1\" (1962-029A)", url="https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1962-029A")),
+    dict(name="Ten Year Margin", tpl=2, rocket=L, problem="Margin", events=["solar_storm", "ground_silent"], based_on=dict(
+        mission="Alouette 1", agency="Defence Research Board / NASA", country="Canada", year=1962, outcome="success",
+        story="Canada's first satellite studied the ionosphere. It was planned to work for one year. Its power supply was designed to lose up to 40% of its solar cell power, and it kept working for ten years.",
+        lesson="Generous margins are what let a spacecraft outlive its plan.",
+        source="NASA NSSDCA Master Catalog, \"Alouette 1\" (1962-049A)", url="https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1962-049A")),
+    dict(name="Wrong Shape", tpl=3, rocket=C, problem="Testing", events=["thermal_test", "software_bug"], readiness=5, based_on=dict(
+        mission="Hubble Space Telescope", agency="NASA / ESA", country="USA / Europe", year=1990, outcome="partial",
+        story="After launch its main mirror turned out to be ground to the wrong shape, by about two thousandths of a millimetre, so the first pictures were blurry. Astronauts fitted corrective optics in 1993.",
+        lesson="Test the finished instrument as a whole, not just its parts.",
+        source="NASA Science, \"Hubble Space Telescope\"", url="https://science.nasa.gov/mission/hubble/")),
+    dict(name="Stuck Antenna", tpl=3, rocket=C, problem="Data", events=["ground_silent", "radio_interference"], based_on=dict(
+        mission="Galileo", agency="NASA / JPL", country="USA", year=1989, outcome="partial",
+        story="Its large main antenna never opened fully, so Galileo had to send everything through a small backup antenna, hundreds of times slower. The team squeezed out the science with data compression.",
+        lesson="Plan for the day your best antenna does not open.",
+        source="NASA Science, \"Galileo\"", url="https://science.nasa.gov/mission/galileo/")),
+    dict(name="Slow Road To The Moon", tpl=2, rocket=R, problem="Power", events=["solar_storm", "orbit_decay"], based_on=dict(
+        mission="SMART-1", agency="ESA", country="Europe", year=2003, outcome="success",
+        story="ESA's first Moon probe flew on a gentle solar-powered ion engine, spiralling out for about fourteen months before it reached the Moon.",
+        lesson="A gentle engine saves fuel, but it needs steady power for a long time.",
+        source="Wikipedia, \"SMART-1\"", url="https://en.wikipedia.org/wiki/SMART-1")),
+    dict(name="Mars On A Budget", tpl=1, rocket=L, problem="Budget", events=["ground_rain", "software_glitch"], based_on=dict(
+        mission="Mars Orbiter Mission (Mangalyaan)", agency="ISRO", country="India", year=2013, outcome="success",
+        story="India's first Mars mission reached orbit on its first try, for about 73 million US dollars, the cheapest Mars mission so far.",
+        lesson="A tight budget forces smart choices, not weaker ones.",
+        source="Wikipedia, \"Mars Orbiter Mission\"", url="https://en.wikipedia.org/wiki/Mars_Orbiter_Mission")),
+    dict(name="First Satellite", tpl=1, rocket=C, problem="Size", events=["vibration_break"], based_on=dict(
+        mission="GhanaSat-1", agency="All Nations University", country="Ghana", year=2017, outcome="success",
+        story="Ghana's first satellite was a 1U CubeSat built by university engineers, carried to the space station and released from there. It photographed Ghana's coastline.",
+        lesson="A small, simple design is enough for a country's first satellite.",
+        source="Wikipedia, \"GhanaSat-1\"", url="https://en.wikipedia.org/wiki/GhanaSat-1")),
+    dict(name="Relay In Deep Space", tpl=2, rocket=R, problem="Radiation", events=["solar_storm", "radio_interference"], readiness=5, based_on=dict(
+        mission="Mars Cube One (MarCO)", agency="NASA / JPL", country="USA", year=2018, outcome="success",
+        story="Two 6U CubeSats flew to Mars behind the InSight lander and relayed its landing news to Earth in near real time. They were the first CubeSats to leave Earth orbit.",
+        lesson="Small spacecraft can do a big job if the radio link is planned well.",
+        source="NASA Science, \"Mars Cube One (MarCO)\"", url="https://science.nasa.gov/mission/marco/")),
+    dict(name="Sail On Sunlight", tpl=1, rocket=R, problem="Sunlight", events=["solar_storm", "orbit_decay"], readiness=5, based_on=dict(
+        mission="LightSail 2", agency="The Planetary Society", country="USA", year=2019, outcome="success",
+        story="A 3U CubeSat that unfolded a sail the size of a boxing ring and used sunlight pushing on it to change its orbit. It flew for over three years.",
+        lesson="Even gentle sunlight can steer a spacecraft, if the design is light enough.",
+        source="Wikipedia, \"LightSail\"", url="https://en.wikipedia.org/wiki/LightSail_2")),
+    dict(name="Second Chance At Venus", tpl=3, rocket=L, problem="Fuel", events=["orbit_decay", "software_glitch"], readiness=5, based_on=dict(
+        mission="Akatsuki", agency="JAXA", country="Japan", year=2010, outcome="partial",
+        story="Its main engine failed during the braking burn and it flew past Venus. Five years later the team fired its small attitude thrusters for twenty minutes and it finally entered orbit.",
+        lesson="With enough spare fuel and a clever plan, a failed mission can get a second chance.",
+        source="JAXA, \"Akatsuki\"", url="https://global.jaxa.jp/projects/sas/planet_c/")),
 ]
 
 ROCKETS = {R: 1, L: 2, C: 3}
 
-# each generated mission's own goal (set after generation; levels 4-20)
+# each generated mission's own goal (set after generation; levels 4-30)
 GOALS = {
     "level4": "Take photos of Earth for 12 weeks and get them to the ground, without letting the battery run flat in the dark.",
     "level5": "Take photos for 12 weeks, and make sure they still reach the ground when no station is in view.",
@@ -139,7 +189,17 @@ GOALS = {
     "level17": "Send photos home for 10 weeks, and never fly software you have not tested.",
     "level18": "Get through every stage of launch, then send photos home fast for 10 weeks.",
     "level19": "Send photos home for 10 weeks, and watch the space weather: storms drag low satellites down.",
-    "level20": "Send storm-watching photos home fast for 10 weeks, with the launch risk spread out."
+    "level20": "Send storm-watching photos home fast for 10 weeks, with the launch risk spread out.",
+    "level21": "Relay television pictures for 12 weeks, with shielding for the radiation belts.",
+    "level22": "Measure the upper atmosphere for 12 weeks, with enough margin to keep working far longer than planned.",
+    "level23": "Send sharp pictures home for 12 weeks, after testing the whole instrument, not just its parts.",
+    "level24": "Send pictures home for 12 weeks even though the big antenna will not open.",
+    "level25": "Reach the Moon the slow way and send pictures home, on a gentle solar-powered engine.",
+    "level26": "Photograph Mars for 12 weeks on a tight budget, and send the pictures home.",
+    "level27": "Build a first satellite that fits the smallest CubeSat size and photographs the coastline.",
+    "level28": "Relay readings home from deep space, with shielding, on a 6U CubeSat.",
+    "level29": "Fly a sail CubeSat for 12 weeks on sunlight alone, and send its pictures home.",
+    "level30": "Get to Venus, survive the failed burn, and send pictures home fast for 10 weeks."
 }
 
 # the real rocket each mission flew on (drawn on the mission card by scripts/ui/rocket_art.gd)
@@ -163,12 +223,22 @@ REAL_ROCKETS = {
     "Hitomi": "H-IIA",
     "PSLV-C39 / IRNSS-1H": "PSLV-XL",
     "Starlink Group 4-7": "Falcon 9",
-    "TROPICS": "Astra Rocket 3.3"
+    "TROPICS": "Astra Rocket 3.3",
+    "Telstar 1": "Thor-Delta",
+    "Alouette 1": "Thor-Agena B",
+    "Hubble Space Telescope": "Space Shuttle",
+    "Galileo": "Space Shuttle",
+    "SMART-1": "Ariane 5",
+    "Mars Orbiter Mission (Mangalyaan)": "PSLV-XL",
+    "GhanaSat-1": "Falcon 9",
+    "Mars Cube One (MarCO)": "Atlas V",
+    "LightSail 2": "Falcon Heavy",
+    "Akatsuki": "H-IIA"
 }   # which hand-made mission each rocket's block is copied from
 
 
 def label(i):
-    tier = "Easy" if i < 5 else "Medium" if i < 10 else "Hard" if i < 15 else "Expert"
+    tier = "Easy" if i < 5 else "Medium" if i < 10 else "Hard" if i < 15 else "Expert" if i < 20 else "Master"
     return "Level %d  ·  %s" % (i + 1, tier)
 
 

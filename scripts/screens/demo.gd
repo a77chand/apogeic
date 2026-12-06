@@ -24,7 +24,7 @@ func _ready() -> void:
 	title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	title.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
 	bar.add_child(title)
-	var intro: Label = UI.label("AP0GEIC 11 teaches how real space missions are designed by letting players make the same trade-offs engineers make, and see what goes wrong. Its 20 missions are based on real spaceflights from around the world, and its NASA problem is a real challenge for Artemis: robots driving themselves near the Moon's south pole. Everything is unlocked for this demo.", 16, UI.C_TEXT, true)
+	var intro: Label = UI.label("AP0GEIC 11 teaches how real space missions are designed by letting players make the same trade-offs engineers make, and see what goes wrong. Its 30 missions are based on real spaceflights from around the world, and its NASA problem is a real challenge for Artemis: robots driving themselves near the Moon's south pole. Everything is unlocked for this demo.", 16, UI.C_TEXT, true)
 	intro.custom_minimum_size = Vector2(1180.0, 0.0)
 	add_child(intro)
 	intro.position = Vector2(50, 90)

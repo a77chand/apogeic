@@ -40,6 +40,11 @@ const SPECS: Dictionary = {
 	"Vostok-K": {"w": 0.07, "body": GREY, "boosters": 2, "blen": 0.52, "bcol": GREY, "taper": true, "nose": "bulb", "bands": [[0.66, 0.70, DARK], [0.78, 0.92, Color(0.85, 0.86, 0.88)]]},
 	"Ariane 5": {"w": 0.085, "body": WHITE, "boosters": 2, "blen": 0.62, "bcol": WHITE, "nose": "bulb", "bands": [[0.02, 0.06, DARK]]},
 	"Falcon 9": {"w": 0.06, "body": WHITE, "nose": "bulb", "legs": true, "bands": [[0.66, 0.71, DARK], [0.02, 0.06, DARK]]},
+	"Thor-Delta": {"w": 0.06, "body": WHITE, "nose": "cone", "fins": true, "bands": [[0.0, 0.5, Color(0.80, 0.82, 0.86)], [0.5, 0.54, DARK]]},
+	"Thor-Agena B": {"w": 0.06, "body": GREY, "nose": "ogive", "fins": true, "bands": [[0.55, 0.60, DARK], [0.78, 0.9, WHITE]]},
+	"Space Shuttle": {"w": 0.075, "body": RUST, "boosters": 2, "blen": 0.58, "bcol": WHITE, "nose": "cone", "fins": true, "bands": [[0.46, 1.0, WHITE]]},
+	"Atlas V": {"w": 0.07, "body": GREY, "boosters": 2, "blen": 0.30, "bcol": GREY, "nose": "bulb", "bands": [[0.66, 0.70, Color(0.75, 0.15, 0.15)]]},
+	"Falcon Heavy": {"w": 0.06, "body": WHITE, "boosters": 2, "blen": 0.9, "bcol": WHITE, "nose": "bulb", "legs": true, "bands": [[0.66, 0.71, DARK], [0.02, 0.06, DARK]]},
 	"Astra Rocket 3.3": {"w": 0.07, "body": Color(0.29, 0.30, 0.33), "nose": "ogive", "short": 0.55, "bands": [[0.6, 1.0, WHITE]]},
 }
 

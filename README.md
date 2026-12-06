@@ -41,7 +41,7 @@ The challenge asks for an interactive game that lets players **design, manage an
 
 | | |
 |---|---|
-| ![Missions](docs/screenshots/02_missions.png) **20 missions**, each with its real rocket and real story | ![Briefing](docs/screenshots/03_briefing.png) **Briefing**: what the real spacecraft was, and the limits to hit |
+| ![Missions](docs/screenshots/02_missions.png) **30 missions**, each with its real rocket and real story | ![Briefing](docs/screenshots/03_briefing.png) **Briefing**: what the real spacecraft was, and the limits to hit |
 | ![Workshop](docs/screenshots/04_workshop.png) **Workshop**: build the spacecraft, six live checks | ![Puzzle 1](docs/screenshots/05_puzzle_mass.png) **Training puzzle**: pack the rocket, then watch what happens |
 | ![Rover route](docs/screenshots/06_rover_route.png) **NASA problem**: plan a route around shadows and dust | ![Trivia](docs/screenshots/07_trivia.png) **Space trivia** with NASA photos |
 | ![Report](docs/screenshots/08_report.png) **Report**: stars, and exactly why it went the way it did | ![Decision](docs/screenshots/09_decision.png) **Decisions under time pressure**: a free clue, paid expert advice, and a 30-second timer |
@@ -53,7 +53,7 @@ The challenge asks for an interactive game that lets players **design, manage an
 | **Impact** | Most students never get to make mission trade-offs. The game lets them do it in a browser with no install, and links each lesson to a real mission, so they learn from the successes and failures of Sputnik, Mars Climate Orbiter, Hitomi and 17 others. A logbook records what was learned. |
 | **Creativity** | A game where you learn by failing: simulations show the crash. In nine missions one option is **what the real team actually did**. Each mission is its own puzzle (a test proves **no two missions share the same best design**). The NASA problem adds a rover route puzzle with shadows that move as you plan. |
 | **Validity** | The rules are real physics at game scale (orbit shadow, power, data bottlenecks, launch stages) and are tested: [`tests/`](tests) has eight checks, including one that proves every mission can be won and one that plays the real screens. CubeSat sizes and mass limits come from the CubeSat Design Specification. Anything illustrative is labelled on screen. |
-| **Relevance** | NASA data is core, not decoration: the NASA problem is built on NASA's south-pole lighting study, VIPER and IPEx papers, and 8 of the 20 missions cite NASA records. See [NASA data and resources](docs/NASA_DATA.md). |
+| **Relevance** | NASA data is core, not decoration: the NASA problem is built on NASA's south-pole lighting study, VIPER and IPEx papers, and 13 of the 30 missions cite NASA records. See [NASA data and resources](docs/NASA_DATA.md). |
 | **Presentation** | A consistent pixel and mission-control style, a short tutorial on each screen, a Judge demo, this README and a [one-page summary](docs/SUBMISSION.md). |
 
 ## The NASA problem: a hopping rover at the Moon's south pole
@@ -68,9 +68,9 @@ Only the structured-light figure (about 97%, NASA Ames) is a measured detection 
 ## More of what's in the game:
 
 - **Training: four short puzzles:** mass, power, data link, budget and time. Puzzles 1, 2 and 4 end with an animated simulation of what really happens to your design.
-- **20 missions** from the USA, the USSR/Russia, China, India, Europe, Japan, the UK, Denmark and commercial operators. Each has its own spacecraft type, instrument, parts, orbit and targets, and a cited source.
+- **30 missions** from the USA, the USSR/Russia, China, India, Europe, Japan, the UK, Denmark, Canada, Ghana and commercial operators, from Sputnik 1 to the Mars CubeSats. Each has its own spacecraft type, instrument, parts, orbit and targets, and a cited source.
 - **Decisions under time pressure:** event cards give 30 seconds, a free clue, and paid expert advice (250 star dust). Running out of time has a penalty.
-- **Progress:** one star opens the next mission, and every 7 missions is a stage (17 of 21 stars to move on). You have 5 lives (a 0-star mission, or leaving a mission part-way, costs one; one comes back every hour). The first 3-star result on a mission earns 500 star dust, and 1,500 buys a life.
+- **Progress:** one star opens the next mission, and every 6 missions is a stage (15 of 18 stars to move on). You have 5 lives (a 0-star mission, or leaving a mission part-way, costs one; one comes back every hour). The first 3-star result on a mission earns 500 star dust, and 1,500 buys a life.
 - **Space trivia** for star dust: 40 questions, 10 per round, never repeating until a level runs out, up to 3 rounds a day.
 - **Your astronaut:** real suit styles from different decades and countries, and mission patch emblems.
 - **Comfort:** text size (small, medium, large), sound and music controls, and first-visit tips that can be switched off.
@@ -99,8 +99,8 @@ godot --headless --path . -s tests/flow_check.gd       # plays through every scr
 - `scripts/autoload/game_state.gd`: the current play-through, lives, star dust and the save file.
 - `scripts/screens/`: one script per screen. Each screen builds its UI in code.
 - `scripts/ui/`: shared pieces such as style helpers, drawn sprites, the animated simulations, rocket drawings, event cards and the menu.
-- `data/*.json`: every balance number, the 20 missions, the events, the puzzles, the trivia and the sources.
-- `tools/`: `make_missions.py` builds missions 4 to 20, and `tune_missions.py` gives each mission its own spacecraft, parts and targets.
+- `data/*.json`: every balance number, the 30 missions, the events, the puzzles, the trivia and the sources.
+- `tools/`: `make_missions.py` builds missions 4 to 30, and `tune_missions.py` gives each mission its own spacecraft, parts and targets.
 - `docs/`: summary, NASA data, credits, licensing, the software spec, architecture notes and the web export steps.
 
 ## Honesty about the numbers:

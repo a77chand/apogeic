@@ -61,8 +61,33 @@ M = {
              "Send photos home fast for 10 weeks, and watch the space weather: storms drag low satellites down."),
  "level20": ("spectra", 6, 5, 75, ["solar_small"], True, "cubesat", ["3u"], "Storm-watching CubeSats", "3U",
              "Send storm-watching readings home for 10 weeks, with shielding for the radiation."),
+ "level21": ("images", 15, 5, 55, ["antenna_big"], True, "satellite", [], "Early communications satellite", "about 77 kg",
+             "Relay television pictures for 12 weeks, with shielding for the radiation belts."),
+ "level22": ("spectra", 8, 22, 36, ["solar_small"], False, "satellite", [], "Ionosphere research satellite", "about 146 kg",
+             "Measure the upper atmosphere for 12 weeks, with enough margin to keep working far longer than planned."),
+ "level23": ("images", 30, 10, 36, ["solar_small"], False, "satellite", [], "Space telescope", "about 11,000 kg",
+             "Send sharp pictures home for 12 weeks, after testing the whole instrument, not just its parts."),
+ "level24": ("images", 6, 22, 55, ["antenna_big", "radio_sband", "solar_small", "battery_small"], False, "satellite", [], "Jupiter orbiter", "about 2,560 kg",
+             "Send pictures home for 12 weeks even though the big antenna will not open."),
+ "level25": ("images", 8, 5, 36, ["solar_small"], True, "satellite", [], "Lunar orbiter with an ion engine", "about 367 kg",
+             "Reach the Moon the slow way and send pictures home, on a gentle solar-powered engine."),
+ "level26": ("images", 15, 10, 36, ["ground2", "battery_small"], False, "satellite", [], "Mars orbiter", "about 1,340 kg",
+             "Photograph Mars for 12 weeks on a tight budget, and send the pictures home."),
+ "level27": ("images", 6, 5, 36, ["solar_large", "battery_std", "radio_sband"], True, "cubesat", ["1u"], "First national CubeSat", "1U",
+             "Build a first satellite that fits the smallest CubeSat size and photographs the coastline."),
+ "level28": ("spectra", 8, 5, 36, ["solar_small", "battery_small"], False, "cubesat", ["6u"], "Deep-space relay CubeSats", "6U",
+             "Relay readings home from deep space, with shielding, on a 6U CubeSat."),
+ "level29": ("images", 8, 5, 36, ["battery_small"], True, "cubesat", ["3u"], "Solar sail CubeSat", "3U",
+             "Fly a sail CubeSat for 12 weeks on sunlight alone, and send its pictures home."),
+ "level30": ("images", 40, 10, 36, ["battery_small"], True, "satellite", [], "Venus orbiter", "about 500 kg",
+             "Get to Venus, survive the failed burn, and send pictures home fast for 10 weeks."),
 }
 
+
+# per-size numbers for missions whose size is not the 3U the budgets were made for (see scripts/core/craft.gd)
+OWN_CRAFT_VALUES = {
+ "level28": {"6u": {"budget_k": 1300}},
+}
 
 # id: (orbit name, rocket name, one line on the real rocket). From each mission's source.
 REAL = {
@@ -86,6 +111,16 @@ REAL = {
  "level18": ("Geosynchronous transfer orbit", "PSLV-XL", "PSLV with larger strap-on boosters."),
  "level19": ("Low Earth orbit, about 210 km at release", "Falcon 9", "SpaceX's reusable rocket."),
  "level20": ("Low Earth orbit, about 550 km", "Astra Rocket 3.3", "A small low-cost launcher (its first TROPICS launch failed)."),
+ "level21": ("Elliptical orbit, about 950 x 5,900 km", "Thor-Delta", "A Thor missile with a Delta upper stage."),
+ "level22": ("Near-circular orbit, about 1,000 km", "Thor-Agena B", "A Thor missile with an Agena upper stage."),
+ "level23": ("Low Earth orbit, about 540 km", "Space Shuttle", "Carried Hubble up in its payload bay on STS-31."),
+ "level24": ("Earth orbit, then on to Jupiter", "Space Shuttle", "Carried Galileo up on STS-34, with an upper stage to leave orbit."),
+ "level25": ("Spiral out to a lunar orbit", "Ariane 5", "Europe's heavy rocket, shared with two other satellites."),
+ "level26": ("Elliptical Mars orbit, about 420 x 77,000 km", "PSLV-XL", "India's rocket with six large strap-on boosters."),
+ "level27": ("Low Earth orbit, about 400 km (from the space station)", "Falcon 9", "SpaceX's reusable rocket, carrying a cargo ship to the station."),
+ "level28": ("Flight past Mars (heliocentric)", "Atlas V", "Launched InSight and the two MarCO CubeSats together."),
+ "level29": ("Low Earth orbit, about 720 km", "Falcon Heavy", "SpaceX's three-core heavy rocket, carrying many small satellites."),
+ "level30": ("Venus orbit (planned), then a second try", "H-IIA", "Japan's main rocket."),
 }
 
 
@@ -125,6 +160,8 @@ def main():
             d["craft_kind"] = ck
             d["craft_sizes"] = sizes
             d["satellite_class"] = {"name": cname, "real_mass": cmass}
+        if lid in OWN_CRAFT_VALUES:   # a size whose launch costs more than the base budget brings its own budget
+            d["craft_values"] = OWN_CRAFT_VALUES[lid]
         real = REAL.get(lid)
         if real:
             d["orbit"]["name"] = real[0]

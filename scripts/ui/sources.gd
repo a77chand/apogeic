@@ -53,7 +53,7 @@ func _ready() -> void:
 			var e: Dictionary = item
 			var src: Dictionary = {"title": str(e.get("title", "")), "cite": "Kind of evidence: " + str(e.get("kind", "")), "url": str(e.get("url", ""))}
 			body.add_child(_card(src, "Supports: " + str(e.get("supports", "")), accessed))
-	body.add_child(UI.label("The real missions behind the 20 levels", 18, UI.C_TEXT))
+	body.add_child(UI.label("The real missions behind the 30 levels", 18, UI.C_TEXT))
 	for id in Data.MISSIONS:
 		var level: Dictionary = Data.load_level(str(id))
 		var b: Dictionary = level.get("based_on", {})
