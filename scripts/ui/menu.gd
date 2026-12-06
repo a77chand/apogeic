@@ -337,6 +337,10 @@ func _on_team() -> void:
 	var team: Label = UI.label("Nebula Forge  ·  NASA Space Apps 2026", 15, UI.C_GOLD)
 	team.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	col.add_child(team)
+	var nominee: Label = UI.label("Global Nominee. Congratulations to the Global Nominees! These projects were selected by Local Event and Universal Event judges to advance to Global Judging. We are so proud of these teams and the entire NASA Space Apps community for addressing challenges we face on Earth and in space.", 14, UI.C_TEXT, true)
+	nominee.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	nominee.custom_minimum_size = Vector2(500.0, 0.0)
+	col.add_child(nominee)
 	for item in TEAM:
 		var role: Array = item
 		var head: Label = UI.label(str(role[0]), 17, UI.C_ACCENT)
